@@ -1,0 +1,1613 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RDCMan programVersion="3.1" schemaVersion="3">
+  <file>
+    <credentialsProfiles>
+      <credentialsProfile inherit="None">
+        <profileName scope="Local">sbetprod\droksandic-a</profileName>
+        <userName>sbetprod\droksandic-a</userName>
+        <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAAw8/wJA3S0mb8zIn0e+XXAAAAAACAAAAAAAQZgAAAAEAACAAAAD78fauUnKNr7KjoANm/v+QXfYnR2+MATcEJPzlDXJp4AAAAAAOgAAAAAIAACAAAACQf+hnf3EfV8EGa1VXRqnBehdPBGewP0aB5q1cPiTfehAAAAA6AgIZe7jlY1yp8XaJjX9yQAAAAJz/M2YueTqv5l92bDwLNg24xMv8Y6az5hVSq4jjNFcOBfJiKIeyy3GxK28cwlvMeCPhmePfaKqarObpBv1buUo=</password>
+        <domain>sbetprod</domain>
+      </credentialsProfile>
+      <credentialsProfile inherit="None">
+        <profileName scope="Local">localhost\pims-su</profileName>
+        <userName>pims-su</userName>
+        <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAAw8/wJA3S0mb8zIn0e+XXAAAAAACAAAAAAAQZgAAAAEAACAAAAAYyTnZZH8Fh8SpcG+A4Ez+eMwZHsKOu+iNMga1xzU1ogAAAAAOgAAAAAIAACAAAAA8RFTRLANXw0a8dAxdCpYQi7REp90XQwN9PlpxKuQvyRAAAABm59AbCUjLi+zq6f0L4MedQAAAAGKZ2dyYVtIuP4ykFcOyMR8vhFDto92cTH7B/dq3kXVoRdgD3ND3R6hBDjJdyaBxBmKJ9N8u+vdRMY6QhI0tuT0=</password>
+        <domain>localhost</domain>
+      </credentialsProfile>
+      <credentialsProfile inherit="None">
+        <profileName scope="Local">sbetenv\droksandic-a</profileName>
+        <userName>droksandic-a</userName>
+        <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAAw8/wJA3S0mb8zIn0e+XXAAAAAACAAAAAAAQZgAAAAEAACAAAAAIXECm6Q8naOxO+pJ1dQCLRNORiozouw+M6ZDHPvw4dwAAAAAOgAAAAAIAACAAAAAS6kNxiijcudmrW/AcvHkBEF+dIMbHP7TWZQoesa4HtxAAAAA/VGAwJ/C0ZMp9j+PHNdppQAAAAE2heYIkWezNl/Osi0qUTWJCsb6STqlxjXRWOry1Wk+O/hWBu6jarqenA0jEBwCcIP3bQkBw7oiiinvOfzULdC0=</password>
+        <domain>sbetenv</domain>
+      </credentialsProfile>
+      <credentialsProfile inherit="None">
+        <profileName scope="Local">sbet-emea\droksandic-a</profileName>
+        <userName>droksandic-a</userName>
+        <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAAw8/wJA3S0mb8zIn0e+XXAAAAAACAAAAAAAQZgAAAAEAACAAAAA+eDAsDe/nWnDYAqLf25XobqMU3vy7X+oW05Bd9PUDBQAAAAAOgAAAAAIAACAAAAAT5MQJe7tDdi/7gbayxoHbufB1zesYpqcHhB4t9xlMChAAAADUFaZZSdlgumrvAZycjvaFQAAAADx5vrGOMkvm2H7iTnQ6fNU8wpYYm3WhtNI4zCqrN+MxiYP5lk3u60rQbu/Ca5JZVfdKt0ZiEWQUTfba8KkVRJM=</password>
+        <domain>sbet-emea</domain>
+      </credentialsProfile>
+      <credentialsProfile inherit="None">
+        <profileName scope="Local">localhost\\Administrator</profileName>
+        <userName>localhost\\Administrator</userName>
+        <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAAw8/wJA3S0mb8zIn0e+XXAAAAAACAAAAAAAQZgAAAAEAACAAAAB+jjJJIYC1e7aZsejSiRKHFx/9sk1bRBiWIQCoT47UnAAAAAAOgAAAAAIAACAAAABPMpE0ZnjGAr3j8brAXdeOZV9PWYlFbgHPnDjoS0DGqhAAAAD6xEOAleqYTf0OuyWCtZ5AQAAAAAGLrs7zesks+kdZlJUJbxllIRoIAR+6roFcM5U3dA6+o0k85qhlwjWXzMHk50J9YWIceQlaD4ImmedqO07laA4=</password>
+        <domain>localhost</domain>
+      </credentialsProfile>
+      <credentialsProfile inherit="None">
+        <profileName scope="Local">sbetprod.ads\nagaraju.challa</profileName>
+        <userName>sbetprod.ads\nagaraju.challa</userName>
+        <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA+ATH+I9HP0uuvwKhnUwmVgAAAAACAAAAAAAQZgAAAAEAACAAAACNCsPoV50Uaz5WMf8UtMPX0RKpTSbBcLQLt0nrMmUglQAAAAAOgAAAAAIAACAAAABEjlntM6AfJNpgqdy5P24qFJhv6sHjndhntI5bAdh5oyAAAAB37R5Fn1dd1GwlQUiRbd6RTBysmzRuh5F7O5Xpy76bnEAAAABcI7h9BKqJasPyFKiD8DaJijPprNUxtkILDhakERrfGj5T2hgiTdwMl8hDwoK1ewMsbEev6ISvwmy4GeNkdPNA</password>
+        <domain>sbetprod.ads</domain>
+      </credentialsProfile>
+      <credentialsProfile inherit="None">
+        <profileName scope="Local">AzureAD\Nagaraju.challa</profileName>
+        <userName>Nagaraju.challa</userName>
+        <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA+ATH+I9HP0uuvwKhnUwmVgAAAAACAAAAAAAQZgAAAAEAACAAAAA4GEkJCuhBp6nYnsKbFUrhfg7qqo68iNVuYIfyqWYEIAAAAAAOgAAAAAIAACAAAAD0CtNDRPlve2YQRCifI1xEISKgu/cfDOmQLOx3JdF83SAAAAC/D1HgLsyObU32QOlBMU26FvZhNOT9FxuagnXWjqC6LkAAAADJDPj5rAWliAR8bgolY87gAqoMErGs5MbZGcov2RWVRXasgDyXc5bP36lAbDSjV7BQ0kxVfPVQWAAd03wgciaI</password>
+        <domain>AzureAD</domain>
+      </credentialsProfile>
+      <credentialsProfile inherit="None">
+        <profileName scope="Local">sbetenv.ads\nagaraju.challa</profileName>
+        <userName>sbetenv.ads\nagaraju.challa</userName>
+        <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAW8tjjggo10anXFuukshDXQAAAAACAAAAAAAQZgAAAAEAACAAAAAbR5ayEg0LDB+QIm0MCFSrG86vIY12qmINzbvokmSbKgAAAAAOgAAAAAIAACAAAAALS5ShVlccvcCZkAXSuOoT914SF5bh2bp1y+BSV7AzsyAAAACeBHK8Ltxmm8l4aSQ0VS+EOyU3rHvIZ7E6TC4iZkhyk0AAAAA5xdn64mlbeB3EXfrUO7LjxYk0GuUU4p7uKJ62zO8ruUfejq/GmnFKpvLiiwwSDIEiOND5I05wCJNRAfJ5KSK+</password>
+        <domain>sbetenv.ads</domain>
+      </credentialsProfile>
+    </credentialsProfiles>
+    <properties>
+      <expanded>True</expanded>
+      <name>Remote Lista</name>
+    </properties>
+    <remoteDesktop inherit="None">
+      <sameSizeAsClientArea>True</sameSizeAsClientArea>
+      <fullScreen>False</fullScreen>
+      <colorDepth>32</colorDepth>
+    </remoteDesktop>
+    <group>
+      <properties>
+        <expanded>True</expanded>
+        <name>DC</name>
+      </properties>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>Dub PROD</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="File">sbetprod.ads\nagaraju.challa</profileName>
+        </logonCredentials>
+        <server>
+          <properties>
+            <name>10.100.251.81</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <name>10.100.251.83</name>
+          </properties>
+        </server>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>Sbet EMEA</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="File">sbet-emea\droksandic-a</profileName>
+        </logonCredentials>
+        <server>
+          <properties>
+            <displayName>Jump</displayName>
+            <name>10.5.1.50</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>MAL-DC01</displayName>
+            <name>10.5.1.10</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>MAL-DC02</displayName>
+            <name>10.5.1.11</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>MAL-DC03</displayName>
+            <name>10.215.0.5</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>MAL-DC04</displayName>
+            <name>10.215.0.6</name>
+          </properties>
+        </server>
+      </group>
+      <group>
+        <properties>
+          <expanded>True</expanded>
+          <name>Sbet ENV</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="File">sbetenv\droksandic-a</profileName>
+        </logonCredentials>
+        <server>
+          <properties>
+            <displayName>ENV-DC03</displayName>
+            <name>10.7.96.1</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>ENV-DC05</displayName>
+            <name>10.7.96.2</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>ENV_DC01</displayName>
+            <name>10.28.1.1</name>
+          </properties>
+        </server>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>Sbet PROD</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="File">sbetprod.ads\nagaraju.challa</profileName>
+        </logonCredentials>
+        <server>
+          <properties>
+            <displayName>PROD-DC01</displayName>
+            <name>10.214.1.200</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PROD-DC02</displayName>
+            <name>10.214.1.201</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PROD-DC03</displayName>
+            <name>10.214.1.202</name>
+          </properties>
+        </server>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>SbetDR</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="Local">Custom</profileName>
+          <userName>droksandic-a</userName>
+          <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAAw8/wJA3S0mb8zIn0e+XXAAAAAACAAAAAAAQZgAAAAEAACAAAAALdok69znbcPHBAYDtR+tZLRVT1vq2LFS/SpOa1DTwqQAAAAAOgAAAAAIAACAAAAAW92Jp1Ocn0VHtPxigsrurbG4Ay+A86vMGeMAaJAnEghAAAADiX3Pobe0oaacYnsD8zenPQAAAACe2wYoaMEu7qX38nd3aKMmfmUxp2t4e5Pl3LUXMZZlVhb22uz1IT0+WNyVe+oBpg/kYdVOGGBWDwMP/lU4l2rg=</password>
+          <domain>sbetdr</domain>
+        </logonCredentials>
+        <server>
+          <properties>
+            <name>10.103.0.11</name>
+          </properties>
+        </server>
+      </group>
+    </group>
+    <group>
+      <properties>
+        <expanded>False</expanded>
+        <name>FinAdmin</name>
+      </properties>
+      <logonCredentials inherit="None">
+        <profileName scope="File">sbetenv.ads\nagaraju.challa</profileName>
+      </logonCredentials>
+      <group>
+        <properties>
+          <expanded>True</expanded>
+          <name>Curacao</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="File">sbetprod\droksandic-a</profileName>
+        </logonCredentials>
+        <server>
+          <properties>
+            <displayName>PVW-IISADMIN01</displayName>
+            <name>10.214.3.113</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-IISADMIN02</displayName>
+            <name>10.214.3.114</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-IISADMIN03</displayName>
+            <name>10.214.3.115</name>
+          </properties>
+        </server>
+      </group>
+      <group>
+        <properties>
+          <expanded>True</expanded>
+          <name>MGA</name>
+        </properties>
+        <server>
+          <properties>
+            <displayName>PVW-CS-IISADM01</displayName>
+            <name>10.216.3.113</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-CS-IISADM02</displayName>
+            <name>10.216.3.114</name>
+          </properties>
+        </server>
+      </group>
+    </group>
+    <group>
+      <properties>
+        <expanded>False</expanded>
+        <name>NeuroPaja</name>
+      </properties>
+      <logonCredentials inherit="None">
+        <profileName scope="File">sbetenv.ads\nagaraju.challa</profileName>
+      </logonCredentials>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>Dev2</name>
+        </properties>
+        <server>
+          <properties>
+            <displayName>1.NeuroPayAdmin Cur</displayName>
+            <name>10.16.0.70</name>
+            <comment>dvw-npay-npadm01</comment>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">sbetenv\droksandic-a</profileName>
+          </logonCredentials>
+        </server>
+        <server>
+          <properties>
+            <displayName>2.NeuroPayAdmin MGA</displayName>
+            <name>10.16.0.71</name>
+            <comment>DVW-CS-NPNADM01</comment>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">sbetenv\droksandic-a</profileName>
+          </logonCredentials>
+        </server>
+        <server>
+          <properties>
+            <displayName>3.NeuroPay Cur</displayName>
+            <name>10.16.0.230</name>
+            <comment>dvw-npay-web01</comment>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="Local">Custom</profileName>
+            <userName>localhost\\Administrator</userName>
+            <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAAw8/wJA3S0mb8zIn0e+XXAAAAAACAAAAAAAQZgAAAAEAACAAAAA4TijOqDNT0aDGCARXHLSZqPgTz9sD8avxnkvFtvAyAwAAAAAOgAAAAAIAACAAAAClrCucNmFitIEENxUIsA8yo5ZwNUXkbAv3xhihOQ0iixAAAAC5EmiMiOMtUGmS4+VDRMUPQAAAAOotKjSxU22S+WfPfnMWszN2/90+lTk7FpSJTT041KZkYMiYaTHwRJ5kA/38NOIH2BBNXEiX4ws867U4MkC01WA=</password>
+            <domain>localhost</domain>
+          </logonCredentials>
+        </server>
+        <server>
+          <properties>
+            <displayName>4.NeruoPay MGA</displayName>
+            <name>10.16.0.231</name>
+            <comment>DVW-CS-NPWEB01</comment>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">localhost\\Administrator</profileName>
+          </logonCredentials>
+        </server>
+        <server>
+          <properties>
+            <displayName>5.PCIAdmin Cur</displayName>
+            <name>10.15.0.130</name>
+            <comment>dvw-npay-adm01</comment>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">localhost\pims-su</profileName>
+          </logonCredentials>
+        </server>
+        <server>
+          <properties>
+            <displayName>6.PCIAdmin MGA</displayName>
+            <name>10.15.0.131</name>
+            <comment>DVW-NP-CSADM01</comment>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">localhost\pims-su</profileName>
+          </logonCredentials>
+        </server>
+        <server>
+          <properties>
+            <displayName>7.NeruoPayAPI Cur</displayName>
+            <name>10.16.0.210</name>
+            <comment>dvw-npay-api01</comment>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">localhost\pims-su</profileName>
+          </logonCredentials>
+        </server>
+        <server>
+          <properties>
+            <displayName>8.NeuroPayAPI MGA</displayName>
+            <name>10.25.0.211</name>
+            <comment>DVW-NP-CSAPI01</comment>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">localhost\pims-su</profileName>
+          </logonCredentials>
+        </server>
+        <server>
+          <properties>
+            <displayName>PCIWeb</displayName>
+            <name>10.15.0.10</name>
+            <comment>dvw-npay-pciweb01</comment>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">localhost\pims-su</profileName>
+          </logonCredentials>
+        </server>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>Prod</name>
+        </properties>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>APR</name>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">sbetprod.ads\nagaraju.challa</profileName>
+          </logonCredentials>
+          <server>
+            <properties>
+              <displayName>APR Cur01</displayName>
+              <name>10.214.1.31</name>
+              <comment>PVW-APR01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>APR Cur02</displayName>
+              <name>10.214.1.32</name>
+              <comment>PVW-APR02.</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>APR MGA01</displayName>
+              <name>10.206.4.31</name>
+              <comment>PVW-CS-APR01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>APR MGA02</displayName>
+              <name>10.206.4.32</name>
+              <comment>PVW-CS-APR02</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>NeuroPay</name>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">sbetprod.ads\nagaraju.challa</profileName>
+          </logonCredentials>
+          <server>
+            <properties>
+              <displayName>NeuroPay Cur01</displayName>
+              <name>10.214.0.68</name>
+              <comment>pvw-npay-web01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPay Cur02</displayName>
+              <name>10.214.0.66</name>
+              <comment>pvw-npay-web02</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPay MGA01</displayName>
+              <name>10.216.0.68</name>
+              <comment>PVW-CS-NPWEB01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPay MGA02</displayName>
+              <name>10.216.0.66</name>
+              <comment>PVW-CS-NPWEB02</comment>
+            </properties>
+            <logonCredentials inherit="None">
+              <profileName scope="File">sbetprod\droksandic-a</profileName>
+            </logonCredentials>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>NeuroPayAdmin</name>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">sbetprod.ads\nagaraju.challa</profileName>
+          </logonCredentials>
+          <server>
+            <properties>
+              <displayName>NeuroPayAdmin Cur01</displayName>
+              <name>10.214.0.69</name>
+              <comment>pvw-npay-nadm01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPayAdmin Cur02</displayName>
+              <name>10.214.0.67</name>
+              <comment>pvw-npay-nadm02</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPayAdmin MGA01</displayName>
+              <name>10.216.0.69</name>
+              <comment>PVW-CS-NPNADM01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPayAdmin MGA02</displayName>
+              <name>10.216.0.67</name>
+              <comment>PVW-CS-NPNADM02</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>NeuroPayAPI</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>NeuroPayAPI Cur01</displayName>
+              <name>10.196.4.180</name>
+              <comment>pvw-npay-api01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPayAPI Cur02</displayName>
+              <name>10.196.4.181</name>
+              <comment>pvw-npay-api02</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPayAPI MGA01</displayName>
+              <name>10.206.4.180</name>
+              <comment>PVW-CS-NPAPI01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPayAPI MGA02</displayName>
+              <name>10.206.4.181</name>
+              <comment>PVW-CS-NPAPI02</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>True</expanded>
+            <name>PCIAdmin</name>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">localhost\pims-su</profileName>
+          </logonCredentials>
+          <server>
+            <properties>
+              <displayName>PCIAdmin01</displayName>
+              <name>10.229.0.129</name>
+              <comment>PRODVW-NPAY-ADM01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PCIAdmin02</displayName>
+              <name>10.229.0.130</name>
+              <comment>PRODVW-NPAY-ADM02</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>PciWebTest</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PciWebTest01</displayName>
+              <name>10.214.0.68</name>
+              <comment>pvw-npay-web01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PciWebTest02</displayName>
+              <name>10.214.0.66</name>
+              <comment>pvw-npay-web02</comment>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>Stage</name>
+        </properties>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Neuropay</name>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">sbetenv\droksandic-a</profileName>
+          </logonCredentials>
+          <server>
+            <properties>
+              <displayName>NeuroPay Cur01</displayName>
+              <name>10.7.16.230</name>
+              <comment>svw-npay-web01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPay Cur02</displayName>
+              <name>10.7.16.231</name>
+              <comment>svw-npay-web02</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPay MGA01</displayName>
+              <name>10.7.16.228</name>
+              <comment>SVW-CS-NPWEB01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPay MGA02</displayName>
+              <name>10.7.16.229</name>
+              <comment>SVW-CS-NPWEB02</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>True</expanded>
+            <name>NeuropayAdmin</name>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">sbetenv\droksandic-a</profileName>
+          </logonCredentials>
+          <server>
+            <properties>
+              <displayName>NeuropayAdmin Cur</displayName>
+              <name>10.7.16.70</name>
+              <comment>svw-npay-nadm01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuropayAdmin MGA</displayName>
+              <name>10.7.16.67</name>
+              <comment>SVW-CS-NPNADM01</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>NeuropayAPI</name>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">localhost\pims-su</profileName>
+          </logonCredentials>
+          <server>
+            <properties>
+              <displayName>NeuroPayAPI Cur01</displayName>
+              <name>10.7.16.210</name>
+              <comment>svw-npay-api01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPayAPI Cur02</displayName>
+              <name>10.7.16.211</name>
+              <comment>svw-npay-api02</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPayApi MGA</displayName>
+              <name>10.7.192.212</name>
+              <comment>SVW-CS-NPAPI01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPayAPI MGA02</displayName>
+              <name>10.7.192.213</name>
+              <comment>SVW-CS-NPAPI02</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>PCIAdmin</name>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">localhost\pims-su</profileName>
+          </logonCredentials>
+          <server>
+            <properties>
+              <displayName>PCIAdmin</displayName>
+              <name>10.191.4.130</name>
+              <comment>svw-npay-adm01</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>PCIWeb</name>
+          </properties>
+          <logonCredentials inherit="None">
+            <profileName scope="File">localhost\pims-su</profileName>
+          </logonCredentials>
+          <server>
+            <properties>
+              <displayName>PCIWeb Cur01</displayName>
+              <name>10.191.4.10</name>
+              <comment>svw-npay-pciweb01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PCIWeb Cur02</displayName>
+              <name>10.191.4.11</name>
+              <comment>svw-npay-pciweb02</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>PciWebTest</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PciWebTest 01</displayName>
+              <name>10.7.16.230</name>
+              <comment>svw-npay-web01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PciWebTest 02</displayName>
+              <name>10.7.16.231</name>
+              <comment>svw-npay-web02</comment>
+            </properties>
+          </server>
+        </group>
+      </group>
+    </group>
+    <group>
+      <properties>
+        <expanded>False</expanded>
+        <name>NPE Release</name>
+      </properties>
+      <logonCredentials inherit="None">
+        <profileName scope="File">sbetenv.ads\nagaraju.challa</profileName>
+      </logonCredentials>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>APR</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="File">sbetenv\droksandic-a</profileName>
+        </logonCredentials>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Dev2</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>APR Cur</displayName>
+              <name>10.16.0.6</name>
+              <comment>DVW-APR01</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>APR MGA</displayName>
+              <name>10.25.0.22</name>
+              <comment>DVW-CSAPR01</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Stage</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>APR Cur</displayName>
+              <name>10.7.16.13</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>APR MGA</displayName>
+              <name>10.7.192.16</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>CGIS</name>
+        </properties>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Dev2</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>DVW-CS-SRVC01</displayName>
+              <name>10.16.0.142</name>
+              <comment>In services:
+
+--------SB Apps - Fincore Batch Upload Request Dispatcher Service
+--------SB Apps - Fincore Mailer Service
+--------SB Apps - Fincore Report Delivery Service - Disabled
+--------SB Apps - UpdateHostURLService 
+
+Web services:
+
+--------CGIS
+--------Insider Tools - Stopped
+--------FinAdmin
+
+--------FinInsider
+
+--------UploadService
+--------tillcard-SvcVoucher
+--------WebCustomerService - Stopped
+--------SportsBookBA - ADminTool-v2</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>DVW-MM1SRVC01</displayName>
+              <name>10.16.0.143</name>
+              <comment>In services:
+
+--------SB Apps - Fincore Back Office Dispatcher Service - Disabled
+--------SB Apps - Fincore Batch Upload Request Dispatcher Service
+--------SB Apps - Fincore Mailer Service
+--------SB Apps - Fincore MM Streaming Server
+--------SB Apps - Fincore Package Trade Processor
+--------SB Apps - Fincore Report Delivery Service
+
+--------SB Apps - Fincore Report Delivery Service SR
+--------SB Apps - CashOutPublishingService COH12
+--------SB Apps - UpdateHostURLService
+--------Finsoft File Transfer Service
+
+Web services:
+
+--------Texas
+--------CGIS
+--------Insider Tools - Stopped
+--------SATaxReporting
+--------UploadService
+--------tillcard-SvcVoucher
+--------WebCustomerService - Stopped
+--------FinAdmin
+--------SportsBookBE-AdminTool-BEEnchanment
+--------SportsBookBE-AdminTool-v2
+--------Fininsider
+
+--------FinAdmin</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Stage</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>SVW-CS-MM1SRVC1</displayName>
+              <name>10.7.16.144</name>
+              <comment>In services:
+
+--------SB Apps - Fincore Batch Upload Request Dispatcher Service
+--------SB Apps - Fincore Mailer Service
+--------SB Apps - Fincore UpdateHostURLService - Disabled
+--------SB Apps - Fincore Report Delivery Service - Disabled
+
+Web services:
+
+--------CGIS
+--------Insider Tools
+--------FinAdmin
+--------FinInsider
+--------UploadService
+--------tillcard-SvcVoucher
+--------WebCustomerService
+--------SportsBookBE-AdminTool-V2</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>SVW-MM1SRVC01</displayName>
+              <name>10.7.16.143</name>
+              <comment>In services:
+
+--------SB Apps - Fincore Batch Upload Request Dispatcher Service
+--------SB Apps - Fincore Mailer Service
+--------SB Apps - Fincore MM Streaming Server
+--------SB Apps - Fincore Package Trade Processor
+--------SB Apps - Fincore Report Delivery Service
+
+--------SB Apps - Fincore Report Delivery Service SR
+--------SB Apps - CashOutPublishingService
+--------SB Apps - UpdateHostURLService
+
+Web services:
+
+--------Texas
+--------CGIS
+--------Insider Tools
+--------FinAdmin
+--------FinInsider
+--------UploadService
+--------tillcard-SvcVoucher
+--------WebCustomerService - Stopped
+--------SportsBookBE-AdminTool-BEEnchanment
+--------SportsBookBE-AdminTool-v2
+--------SATaxReporting</comment>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>NeuroPay</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="File">sbetenv\droksandic-a</profileName>
+        </logonCredentials>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Dev2</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>NeuroPay Cur</displayName>
+              <name>10.16.0.230</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPay MGA</displayName>
+              <name>10.16.0.231</name>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Stage</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>Neuropay Cur 1</displayName>
+              <name>10.7.16.230</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPay Cur2</displayName>
+              <name>10.7.16.231</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPay MGA 1</displayName>
+              <name>10.7.16.228</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuroPay MGA 2</displayName>
+              <name>10.7.16.229</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>NeuroPay Admin</name>
+        </properties>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Dev2</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>NeuropayAdmin Cur</displayName>
+              <name>10.16.0.70</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuropayAdmin MGA</displayName>
+              <name>10.16.0.71</name>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Stage</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>NeuropayAdmin Cur</displayName>
+              <name>10.7.16.70</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuropayAdmin Stage</displayName>
+              <name>10.7.16.67</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>OStream Adapters</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="File">sbetenv\droksandic-a</profileName>
+        </logonCredentials>
+        <group>
+          <properties>
+            <expanded>True</expanded>
+            <name>Dev2</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>DEV-VW-FEED01</displayName>
+              <name>10.16.0.65</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>DVW-E3-INT04</displayName>
+              <name>10.25.0.73</name>
+              <comment>---------MM1BOKafkaPublisher
+---------MM1BETKafkaPublisher
+
+---------MM1BetKafkaPublisherMGA
+---------MM1BattleCatPublisher</comment>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>True</expanded>
+            <name>Stage</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>STAGE-VW-FEED01</displayName>
+              <name>10.7.16.51</name>
+              <comment>SB-APPS Fincore BetGenius MatchStateFeed
+
+SB-APPS Fincore BWin Input Adapter - Disabled
+
+SB-APPS Fincore BWin Price Calculator
+
+SB-APPS Fincore Don Best Input Adapter
+
+SB-APPS Fincore SSolutions Input Adapter
+
+SB-APPS MM1OStreamAdapter - BetGenius
+
+SB APPS MM1OStreamAdapter - BetGeniusWs
+
+SB-APPS MM1OStreamAdapter - BetRadar - Disabled
+
+SB-APPS MM1OStreamAdapter - BWin
+
+SB-APPS MM1OStreamAdapter - DonBest
+
+SB-APPS MM1OStreamAdapter - Ssolutions
+
+SB-APPS Fincore Feed Monitoring Service</comment>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>SVW-E3-INT04</displayName>
+              <name>10.7.192.53</name>
+              <comment>---------MM1BOKafkaPublisher
+
+---------MM1BetKafkaPublisherMGA
+---------MM1BOKafkaPublisher
+---------Wildfly -  Disabled</comment>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>PaymentAPI</name>
+        </properties>
+        <group>
+          <properties>
+            <expanded>True</expanded>
+            <name>Dev2</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>NeuropayAPI Cur</displayName>
+              <name>10.16.0.210</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuropayAPI MGA</displayName>
+              <name>10.25.0.211</name>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Stage</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>NeuropayAPI Cur 1</displayName>
+              <name>10.7.16.210</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>NeuropayAPI Cur 2</displayName>
+              <name>10.7.16.211</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>PCIAdmin</name>
+        </properties>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Dev2</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PCIAdmin Cur</displayName>
+              <name>10.15.0.130</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PCIAdmin MGA</displayName>
+              <name>10.15.0.131</name>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Stage</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PCIAdmin</displayName>
+              <name>10.191.4.130</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>PCIWeb</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="Local">Custom</profileName>
+          <userName>pims-su</userName>
+          <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAAw8/wJA3S0mb8zIn0e+XXAAAAAACAAAAAAAQZgAAAAEAACAAAABh4cFnufgnNmfb2AsT5sw6oeKNd4LITbiF+a30To/oPQAAAAAOgAAAAAIAACAAAAAM2xu3/3EfWpJFB0ZzKsU9/zfT0Yi/zY1vMr7JAzJbdhAAAAAFXEvIYJ9PHniQSU4+zPCvQAAAAK2a2apbBxeNNP4LC0t4W98M4AR0SIymicZGsGkAgZ5vv5gqRf0WdnEqtMJAe5hP4jf/FeoE4Jub/rPs11XYErc=</password>
+          <domain>localhost</domain>
+        </logonCredentials>
+        <group>
+          <properties>
+            <expanded>True</expanded>
+            <name>Dev2</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PCIWeb</displayName>
+              <name>10.15.0.10</name>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Stage</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PCIWeb 1</displayName>
+              <name>10.191.4.10</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PCIWeb 2</displayName>
+              <name>10.191.4.11</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>Routing Services</name>
+        </properties>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Dev2</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>DVW-BSRTRNPAY01</displayName>
+              <name>10.25.0.51</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>DVW-BSRTRSRVC01</displayName>
+              <name>10.16.0.145</name>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Stage</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>SVW-BSRTRNPAY01</displayName>
+              <name>10.7.192.14</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>SVW-BSRTRNPAY02</displayName>
+              <name>10.7.192.15</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>SVW-BSRTRSRVC01</displayName>
+              <name>10.7.16.145</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+    </group>
+    <group>
+      <properties>
+        <expanded>True</expanded>
+        <name>PCI OCI</name>
+      </properties>
+      <logonCredentials inherit="None">
+        <profileName scope="File">AzureAD\Nagaraju.challa</profileName>
+      </logonCredentials>
+      <server>
+        <properties>
+          <displayName>OCI-NPPCI-JMP01</displayName>
+          <name>10.230.6.205</name>
+        </properties>
+      </server>
+    </group>
+    <group>
+      <properties>
+        <expanded>False</expanded>
+        <name>PROD</name>
+      </properties>
+      <logonCredentials inherit="None">
+        <profileName scope="File">sbetprod.ads\nagaraju.challa</profileName>
+      </logonCredentials>
+      <group>
+        <properties>
+          <expanded>True</expanded>
+          <name>Adapteri</name>
+        </properties>
+        <server>
+          <properties>
+            <displayName>PROD-PW-SPS01</displayName>
+            <name>10.214.1.166</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-CS-MM1SRVC1 MGA</displayName>
+            <name>10.216.4.143</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-CS-SBBEADM1                SportsBookBE-AdminTool-V2</displayName>
+            <name>10.216.2.14</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-E3-INT04 Kafka Publisher</displayName>
+            <name>10.202.0.138</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-FEED-BBLD01</displayName>
+            <name>10.214.1.65</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-FEED-BBLD02</displayName>
+            <name>10.214.1.66</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-FEED-BGEN01</displayName>
+            <name>10.214.0.80</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-FEED-DBST01</displayName>
+            <name>10.214.0.82</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-FEED-RBAL01</displayName>
+            <name>10.214.0.84</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-MM1SRVC01</displayName>
+            <name>10.214.4.143</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-WEB-MISC01                SportsBookBE-AdminTool-V2</displayName>
+            <name>10.214.0.207</name>
+          </properties>
+        </server>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>APR</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="File">sbetprod\droksandic-a</profileName>
+        </logonCredentials>
+        <group>
+          <properties>
+            <expanded>True</expanded>
+            <name>Cur</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PVW-APR01</displayName>
+              <name>10.214.1.31</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PVW-APR02</displayName>
+              <name>10.214.1.32</name>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>True</expanded>
+            <name>MGA</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PVW-CS-APR01</displayName>
+              <name>10.206.4.31</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PVW-CS-APR02</displayName>
+              <name>10.206.4.32</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>CGIS</name>
+        </properties>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Cur</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PVW-CGIS01</displayName>
+              <name>10.196.4.123</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PVW-CGIS02</displayName>
+              <name>10.196.4.124</name>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>MGA</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PVW-CS-CGIS01</displayName>
+              <name>10.206.4.123</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PVW-CS-CGIS02</displayName>
+              <name>10.206.4.124</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>FinAdmin</name>
+        </properties>
+        <group>
+          <properties>
+            <expanded>True</expanded>
+            <name>CUR</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PVW-IISADMIN01</displayName>
+              <name>10.214.3.113</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PVW-IISADMIN02</displayName>
+              <name>10.214.3.114</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PVW-IISADMIN03</displayName>
+              <name>10.214.3.115</name>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>True</expanded>
+            <name>MGA</name>
+          </properties>
+          <server>
+            <properties>
+              <displayName>PVW-CS-IISADM01</displayName>
+              <name>10.216.3.113</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <displayName>PVW-CS-IISADM02</displayName>
+              <name>10.216.3.114</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>Routing Service</name>
+        </properties>
+        <logonCredentials inherit="None">
+          <profileName scope="File">sbetprod\droksandic-a</profileName>
+        </logonCredentials>
+        <server>
+          <properties>
+            <displayName>PVW-BSRTRCGIS01</displayName>
+            <name>10.196.4.110</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-BSRTRCGIS02</displayName>
+            <name>10.196.4.111</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-BSRTRNPAY01</displayName>
+            <name>10.196.4.46</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-BSRTRNPAY02</displayName>
+            <name>10.196.4.47</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-BSRTRSRVC01</displayName>
+            <name>10.214.0.73</name>
+          </properties>
+        </server>
+        <server>
+          <properties>
+            <displayName>PVW-BSRTRSRVC02</displayName>
+            <name>10.214.0.74</name>
+          </properties>
+        </server>
+      </group>
+    </group>
+    <group>
+      <properties>
+        <expanded>False</expanded>
+        <name>Windows Patching</name>
+      </properties>
+      <group>
+        <properties>
+          <expanded>False</expanded>
+          <name>NPE</name>
+        </properties>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Week-2 Friday</name>
+          </properties>
+          <server>
+            <properties>
+              <name>DVW-BSRTRNPAY01.sbetenv.ads</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <name>DVW-BSRTRSRVC01.sbetenv.ads</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <name>DVW-E3-INT04.sbetenv.ads</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <name>DVW-NPAY-API01.sbetenv.ads</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <name>DVW-SVC-GODDSRS.sbetenv.ads</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <name>ENV-DC03.sbetenv.ads</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <name>NVW-WSUS01.sbetenv.ads</name>
+            </properties>
+          </server>
+        </group>
+        <group>
+          <properties>
+            <expanded>False</expanded>
+            <name>Week-3 Tuesday</name>
+          </properties>
+          <server>
+            <properties>
+              <name>ENV-DC03.sbetenv.ads</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <name>SVW-BSRTRNPAY01.sbetenv.ads</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <name>SVW-BSRTRSRVC01.sbetenv.ads</name>
+            </properties>
+          </server>
+          <server>
+            <properties>
+              <name>SVW-E3-INT04.sbetenv.ads</name>
+            </properties>
+          </server>
+        </group>
+      </group>
+    </group>
+  </file>
+  <connected />
+  <favorites>
+    <server>Remote Lista\NeuroPaja\Prod\NeuroPay\NeuroPay Cur01</server>
+  </favorites>
+  <recentlyUsed />
+</RDCMan>
